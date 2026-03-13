@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALBAvision</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { height: 100%; font-family: system-ui, -apple-system, sans-serif; background: #121212; color: #e0e0e0; }
+    .container { display: flex; height: 100vh; }
+    .panel { padding: 1.5rem; overflow-y: auto; }
+    .panel-left { width: 30%; background: #1a1a1a; border-right: 1px solid #2a2a2a; }
+    .panel-center { width: 40%; background: #121212; }
+    .panel-right { width: 30%; background: #1a1a1a; border-left: 1px solid #2a2a2a; }
+    h2 { margin-bottom: 1rem; color: #ffffff; font-size: 1.1rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="panel panel-left">
+      <h2>Left Panel</h2>
+    </div>
+    <div class="panel panel-center">
+      <h2>Center Panel</h2>
+    </div>
+    <div class="panel panel-right">
+      <h2>Right Panel</h2>
+    </div>
+  </div>
+</body>
+</html>
